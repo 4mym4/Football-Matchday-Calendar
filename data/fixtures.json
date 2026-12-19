@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T09:28:23.319Z",
-  "windowStart": "2026-12-11",
-  "windowEnd": "2027-02-16",
+  "generatedAt": "2026-12-19T09:04:30.098Z",
+  "windowStart": "2026-12-12",
+  "windowEnd": "2027-02-17",
   "leaguesRequested": [
     "PL",
     "PD",
@@ -12,50 +12,6 @@
   ],
   "leaguesFailed": [],
   "matches": [
-    {
-      "id": 565888,
-      "competition": "BL1",
-      "utcDate": "2026-12-11T19:30:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Hamburger SV",
-      "awayTeam": "FC Schalke 04",
-      "venue": null
-    },
-    {
-      "id": 558491,
-      "competition": "SA",
-      "utcDate": "2026-12-11T19:45:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Udinese Calcio",
-      "awayTeam": "Frosinone Calcio",
-      "venue": null
-    },
-    {
-      "id": 559602,
-      "competition": "FL1",
-      "utcDate": "2026-12-11T19:45:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "AJ Auxerre",
-      "awayTeam": "Toulouse FC",
-      "venue": null
-    },
-    {
-      "id": 564783,
-      "competition": "PD",
-      "utcDate": "2026-12-11T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Elche CF",
-      "awayTeam": "Sevilla FC",
-      "venue": null
-    },
     {
       "id": 564782,
       "competition": "PD",
@@ -544,7 +500,7 @@
       "id": 558482,
       "competition": "SA",
       "utcDate": "2026-12-18T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Frosinone Calcio",
@@ -555,7 +511,7 @@
       "id": 565894,
       "competition": "BL1",
       "utcDate": "2026-12-18T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "homeTeam": "FC Bayern München",
@@ -566,7 +522,7 @@
       "id": 558486,
       "competition": "SA",
       "utcDate": "2026-12-18T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "homeTeam": "US Lecce",
@@ -4237,102 +4193,14 @@
       "venue": null
     },
     {
-      "id": 565947,
-      "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Eintracht Frankfurt",
-      "awayTeam": "1. FSV Mainz 05",
-      "venue": null
-    },
-    {
-      "id": 565948,
-      "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Borussia Mönchengladbach",
-      "awayTeam": "SC Freiburg",
-      "venue": null
-    },
-    {
-      "id": 565949,
-      "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "FC Schalke 04",
-      "awayTeam": "1. FC Union Berlin",
-      "venue": null
-    },
-    {
-      "id": 565950,
-      "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Hamburger SV",
-      "awayTeam": "RB Leipzig",
-      "venue": null
-    },
-    {
-      "id": 565951,
-      "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Bayer 04 Leverkusen",
-      "awayTeam": "FC Augsburg",
-      "venue": null
-    },
-    {
       "id": 565952,
       "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
+      "utcDate": "2027-02-05T19:30:00Z",
+      "status": "TIMED",
       "matchday": 20,
       "stage": "REGULAR_SEASON",
       "homeTeam": "SV Werder Bremen",
       "awayTeam": "1. FC Köln",
-      "venue": null
-    },
-    {
-      "id": 565953,
-      "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "VfB Stuttgart",
-      "awayTeam": "TSG 1899 Hoffenheim",
-      "venue": null
-    },
-    {
-      "id": 565954,
-      "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "FC Bayern München",
-      "awayTeam": "SV 07 Elversberg",
-      "venue": null
-    },
-    {
-      "id": 565955,
-      "competition": "BL1",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "SC Paderborn 07",
-      "awayTeam": "Borussia Dortmund",
       "venue": null
     },
     {
@@ -4421,6 +4289,61 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "AJ Auxerre",
       "awayTeam": "AS Monaco FC",
+      "venue": null
+    },
+    {
+      "id": 565947,
+      "competition": "BL1",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "1. FSV Mainz 05",
+      "venue": null
+    },
+    {
+      "id": 565948,
+      "competition": "BL1",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Borussia Mönchengladbach",
+      "awayTeam": "SC Freiburg",
+      "venue": null
+    },
+    {
+      "id": 565949,
+      "competition": "BL1",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "FC Schalke 04",
+      "awayTeam": "1. FC Union Berlin",
+      "venue": null
+    },
+    {
+      "id": 565951,
+      "competition": "BL1",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Bayer 04 Leverkusen",
+      "awayTeam": "FC Augsburg",
+      "venue": null
+    },
+    {
+      "id": 565953,
+      "competition": "BL1",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "TSG 1899 Hoffenheim",
       "venue": null
     },
     {
@@ -4531,6 +4454,17 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Nottingham Forest FC",
       "awayTeam": "Brentford FC",
+      "venue": null
+    },
+    {
+      "id": 565950,
+      "competition": "BL1",
+      "utcDate": "2027-02-06T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Hamburger SV",
+      "awayTeam": "RB Leipzig",
       "venue": null
     },
     {
@@ -4732,6 +4666,28 @@
       "venue": null
     },
     {
+      "id": 565954,
+      "competition": "BL1",
+      "utcDate": "2027-02-07T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "FC Bayern München",
+      "awayTeam": "SV 07 Elversberg",
+      "venue": null
+    },
+    {
+      "id": 565955,
+      "competition": "BL1",
+      "utcDate": "2027-02-07T16:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "SC Paderborn 07",
+      "awayTeam": "Borussia Dortmund",
+      "venue": null
+    },
+    {
       "id": 559549,
       "competition": "FL1",
       "utcDate": "2027-02-07T19:45:00Z",
@@ -4853,102 +4809,14 @@
       "venue": null
     },
     {
-      "id": 565956,
-      "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 21,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "1. FC Köln",
-      "awayTeam": "Hamburger SV",
-      "venue": null
-    },
-    {
-      "id": 565957,
-      "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 21,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "1. FSV Mainz 05",
-      "awayTeam": "Borussia Mönchengladbach",
-      "venue": null
-    },
-    {
-      "id": 565958,
-      "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 21,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "1. FC Union Berlin",
-      "awayTeam": "FC Bayern München",
-      "venue": null
-    },
-    {
       "id": 565959,
       "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
+      "utcDate": "2027-02-12T19:30:00Z",
+      "status": "TIMED",
       "matchday": 21,
       "stage": "REGULAR_SEASON",
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "FC Schalke 04",
-      "venue": null
-    },
-    {
-      "id": 565960,
-      "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 21,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Borussia Dortmund",
-      "awayTeam": "VfB Stuttgart",
-      "venue": null
-    },
-    {
-      "id": 565961,
-      "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 21,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "TSG 1899 Hoffenheim",
-      "awayTeam": "SC Paderborn 07",
-      "venue": null
-    },
-    {
-      "id": 565962,
-      "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 21,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "SC Freiburg",
-      "awayTeam": "Eintracht Frankfurt",
-      "venue": null
-    },
-    {
-      "id": 565963,
-      "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 21,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "FC Augsburg",
-      "awayTeam": "SV Werder Bremen",
-      "venue": null
-    },
-    {
-      "id": 565964,
-      "competition": "BL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 21,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "RB Leipzig",
-      "awayTeam": "Bayer 04 Leverkusen",
       "venue": null
     },
     {
@@ -5048,6 +4916,72 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Olympique Lyonnais",
       "awayTeam": "Racing Club de Lens",
+      "venue": null
+    },
+    {
+      "id": 565957,
+      "competition": "BL1",
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "1. FSV Mainz 05",
+      "awayTeam": "Borussia Mönchengladbach",
+      "venue": null
+    },
+    {
+      "id": 565958,
+      "competition": "BL1",
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "1. FC Union Berlin",
+      "awayTeam": "FC Bayern München",
+      "venue": null
+    },
+    {
+      "id": 565960,
+      "competition": "BL1",
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "VfB Stuttgart",
+      "venue": null
+    },
+    {
+      "id": 565961,
+      "competition": "BL1",
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "TSG 1899 Hoffenheim",
+      "awayTeam": "SC Paderborn 07",
+      "venue": null
+    },
+    {
+      "id": 565964,
+      "competition": "BL1",
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "RB Leipzig",
+      "awayTeam": "Bayer 04 Leverkusen",
+      "venue": null
+    },
+    {
+      "id": 565956,
+      "competition": "BL1",
+      "utcDate": "2027-02-13T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "1. FC Köln",
+      "awayTeam": "Hamburger SV",
       "venue": null
     },
     {
@@ -5268,6 +5202,28 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "FC Internazionale Milano",
       "awayTeam": "AC Milan",
+      "venue": null
+    },
+    {
+      "id": 565963,
+      "competition": "BL1",
+      "utcDate": "2027-02-14T14:30:00Z",
+      "status": "TIMED",
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "FC Augsburg",
+      "awayTeam": "SV Werder Bremen",
+      "venue": null
+    },
+    {
+      "id": 565962,
+      "competition": "BL1",
+      "utcDate": "2027-02-14T16:30:00Z",
+      "status": "TIMED",
+      "matchday": 21,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "SC Freiburg",
+      "awayTeam": "Eintracht Frankfurt",
       "venue": null
     }
   ]
