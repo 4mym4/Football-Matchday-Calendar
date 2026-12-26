@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T10:20:02.883Z",
-  "windowStart": "2026-12-18",
-  "windowEnd": "2027-02-23",
+  "generatedAt": "2026-12-26T09:48:33.552Z",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2027-02-24",
   "leaguesRequested": [
     "PL",
     "PD",
@@ -12,39 +12,6 @@
   ],
   "leaguesFailed": [],
   "matches": [
-    {
-      "id": 558482,
-      "competition": "SA",
-      "utcDate": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Frosinone Calcio",
-      "awayTeam": "SS Lazio",
-      "venue": null
-    },
-    {
-      "id": 565894,
-      "competition": "BL1",
-      "utcDate": "2026-12-18T19:30:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "FC Bayern München",
-      "awayTeam": "SV Werder Bremen",
-      "venue": null
-    },
-    {
-      "id": 558486,
-      "competition": "SA",
-      "utcDate": "2026-12-18T19:45:00Z",
-      "status": "FINISHED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "US Lecce",
-      "awayTeam": "FC Internazionale Milano",
-      "venue": null
-    },
     {
       "id": 560695,
       "competition": "PL",
