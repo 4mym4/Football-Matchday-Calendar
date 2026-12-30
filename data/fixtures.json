@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T10:49:11.429Z",
-  "windowStart": "2026-12-22",
-  "windowEnd": "2027-02-27",
+  "generatedAt": "2026-12-30T10:37:23.942Z",
+  "windowStart": "2026-12-23",
+  "windowEnd": "2027-02-28",
   "leaguesRequested": [
     "PL",
     "PD",
@@ -126,7 +126,7 @@
       "id": 560716,
       "competition": "PL",
       "utcDate": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Hull City AFC",
@@ -137,7 +137,7 @@
       "id": 560719,
       "competition": "PL",
       "utcDate": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Tottenham Hotspur FC",
@@ -148,7 +148,7 @@
       "id": 560720,
       "competition": "PL",
       "utcDate": "2026-12-29T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Everton FC",
@@ -1344,6 +1344,17 @@
       "venue": null
     },
     {
+      "id": 564822,
+      "competition": "PD",
+      "utcDate": "2027-01-15T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Levante UD",
+      "awayTeam": "RCD Espanyol de Barcelona",
+      "venue": null
+    },
+    {
       "id": 560748,
       "competition": "PL",
       "utcDate": "2027-01-16T12:30:00Z",
@@ -1352,6 +1363,17 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Coventry City FC",
       "awayTeam": "Everton FC",
+      "venue": null
+    },
+    {
+      "id": 564820,
+      "competition": "PD",
+      "utcDate": "2027-01-16T13:00:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Villarreal CF",
+      "awayTeam": "Deportivo Alavés",
       "venue": null
     },
     {
@@ -1476,6 +1498,17 @@
       "venue": null
     },
     {
+      "id": 564827,
+      "competition": "PD",
+      "utcDate": "2027-01-16T15:15:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Club Atlético de Madrid",
+      "awayTeam": "Real Sociedad de Fútbol",
+      "venue": null
+    },
+    {
       "id": 559584,
       "competition": "FL1",
       "utcDate": "2027-01-16T16:15:00Z",
@@ -1506,6 +1539,17 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Aston Villa FC",
       "awayTeam": "Manchester United FC",
+      "venue": null
+    },
+    {
+      "id": 564826,
+      "competition": "PD",
+      "utcDate": "2027-01-16T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Real Betis Balompié",
+      "awayTeam": "RC Deportivo La Coruña",
       "venue": null
     },
     {
@@ -1577,111 +1621,12 @@
     {
       "id": 564818,
       "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
+      "utcDate": "2027-01-16T20:00:00Z",
+      "status": "TIMED",
       "matchday": 20,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Málaga CF",
       "awayTeam": "Real Madrid CF",
-      "venue": null
-    },
-    {
-      "id": 564819,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "FC Barcelona",
-      "awayTeam": "Elche CF",
-      "venue": null
-    },
-    {
-      "id": 564820,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Villarreal CF",
-      "awayTeam": "Deportivo Alavés",
-      "venue": null
-    },
-    {
-      "id": 564821,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Real Racing Club de Santander",
-      "awayTeam": "CA Osasuna",
-      "venue": null
-    },
-    {
-      "id": 564822,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Levante UD",
-      "awayTeam": "RCD Espanyol de Barcelona",
-      "venue": null
-    },
-    {
-      "id": 564823,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "RC Celta de Vigo",
-      "awayTeam": "Valencia CF",
-      "venue": null
-    },
-    {
-      "id": 564824,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Getafe CF",
-      "awayTeam": "Athletic Club",
-      "venue": null
-    },
-    {
-      "id": 564825,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Rayo Vallecano de Madrid",
-      "awayTeam": "Sevilla FC",
-      "venue": null
-    },
-    {
-      "id": 564826,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Real Betis Balompié",
-      "awayTeam": "RC Deportivo La Coruña",
-      "venue": null
-    },
-    {
-      "id": 564827,
-      "competition": "PD",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Club Atlético de Madrid",
-      "awayTeam": "Real Sociedad de Fútbol",
       "venue": null
     },
     {
@@ -1693,6 +1638,17 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "US Lecce",
       "awayTeam": "Udinese Calcio",
+      "venue": null
+    },
+    {
+      "id": 564824,
+      "competition": "PD",
+      "utcDate": "2027-01-17T13:00:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Getafe CF",
+      "awayTeam": "Athletic Club",
       "venue": null
     },
     {
@@ -1740,6 +1696,17 @@
       "venue": null
     },
     {
+      "id": 564819,
+      "competition": "PD",
+      "utcDate": "2027-01-17T15:15:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "FC Barcelona",
+      "awayTeam": "Elche CF",
+      "venue": null
+    },
+    {
       "id": 559583,
       "competition": "FL1",
       "utcDate": "2027-01-17T16:15:00Z",
@@ -1784,6 +1751,17 @@
       "venue": null
     },
     {
+      "id": 564825,
+      "competition": "PD",
+      "utcDate": "2027-01-17T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Rayo Vallecano de Madrid",
+      "awayTeam": "Sevilla FC",
+      "venue": null
+    },
+    {
       "id": 558441,
       "competition": "SA",
       "utcDate": "2027-01-17T19:45:00Z",
@@ -1806,6 +1784,17 @@
       "venue": null
     },
     {
+      "id": 564823,
+      "competition": "PD",
+      "utcDate": "2027-01-17T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "RC Celta de Vigo",
+      "awayTeam": "Valencia CF",
+      "venue": null
+    },
+    {
       "id": 558447,
       "competition": "SA",
       "utcDate": "2027-01-18T19:45:00Z",
@@ -1825,6 +1814,17 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Brentford FC",
       "awayTeam": "Brighton & Hove Albion FC",
+      "venue": null
+    },
+    {
+      "id": 564821,
+      "competition": "PD",
+      "utcDate": "2027-01-18T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Real Racing Club de Santander",
+      "awayTeam": "CA Osasuna",
       "venue": null
     },
     {
@@ -5334,6 +5334,39 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Frosinone Calcio",
       "awayTeam": "SSC Napoli",
+      "venue": null
+    },
+    {
+      "id": 560808,
+      "competition": "PL",
+      "utcDate": "2027-02-28T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 27,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Aston Villa FC",
+      "awayTeam": "Chelsea FC",
+      "venue": null
+    },
+    {
+      "id": 560803,
+      "competition": "PL",
+      "utcDate": "2027-02-28T16:30:00Z",
+      "status": "TIMED",
+      "matchday": 27,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Manchester United FC",
+      "awayTeam": "Arsenal FC",
+      "venue": null
+    },
+    {
+      "id": 559522,
+      "competition": "FL1",
+      "utcDate": "2027-02-28T19:45:00Z",
+      "status": "TIMED",
+      "matchday": 22,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Paris Saint-Germain FC",
+      "awayTeam": "Racing Club de Lens",
       "venue": null
     }
   ]
