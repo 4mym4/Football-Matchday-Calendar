@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T10:41:08.869Z",
-  "windowStart": "2026-12-24",
-  "windowEnd": "2027-03-01",
+  "generatedAt": "2027-01-01T10:56:21.100Z",
+  "windowStart": "2026-12-25",
+  "windowEnd": "2027-03-02",
   "leaguesRequested": [
     "PL",
     "PD",
@@ -5367,6 +5367,105 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Paris Saint-Germain FC",
       "awayTeam": "Racing Club de Lens",
+      "venue": null
+    },
+    {
+      "id": 565983,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "Borussia Dortmund",
+      "venue": null
+    },
+    {
+      "id": 565984,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "FC Schalke 04",
+      "awayTeam": "1. FC Köln",
+      "venue": null
+    },
+    {
+      "id": 565985,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Bayer 04 Leverkusen",
+      "awayTeam": "TSG 1899 Hoffenheim",
+      "venue": null
+    },
+    {
+      "id": 565986,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "FC Bayern München",
+      "awayTeam": "SC Freiburg",
+      "venue": null
+    },
+    {
+      "id": 565987,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "SV Werder Bremen",
+      "awayTeam": "1. FSV Mainz 05",
+      "venue": null
+    },
+    {
+      "id": 565988,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "1. FC Union Berlin",
+      "awayTeam": "FC Augsburg",
+      "venue": null
+    },
+    {
+      "id": 565989,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "SV 07 Elversberg",
+      "awayTeam": "RB Leipzig",
+      "venue": null
+    },
+    {
+      "id": 565990,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Borussia Mönchengladbach",
+      "awayTeam": "VfB Stuttgart",
+      "venue": null
+    },
+    {
+      "id": 565991,
+      "competition": "BL1",
+      "utcDate": "2027-03-03T00:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 24,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Hamburger SV",
+      "awayTeam": "SC Paderborn 07",
       "venue": null
     }
   ]
