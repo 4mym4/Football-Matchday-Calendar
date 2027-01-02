@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T10:56:21.100Z",
-  "windowStart": "2026-12-25",
-  "windowEnd": "2027-03-02",
+  "generatedAt": "2027-01-02T10:13:30.309Z",
+  "windowStart": "2026-12-26",
+  "windowEnd": "2027-03-03",
   "leaguesRequested": [
     "PL",
     "PD",
@@ -236,7 +236,7 @@
       "id": 560724,
       "competition": "PL",
       "utcDate": "2027-01-01T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "homeTeam": "Leeds United FC",
@@ -3918,17 +3918,6 @@
       "venue": null
     },
     {
-      "id": 559541,
-      "competition": "FL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Paris FC",
-      "awayTeam": "ES Troyes AC",
-      "venue": null
-    },
-    {
       "id": 559542,
       "competition": "FL1",
       "utcDate": "2027-02-13T00:00:00Z",
@@ -3937,39 +3926,6 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Le Mans FC",
       "awayTeam": "Paris Saint-Germain FC",
-      "venue": null
-    },
-    {
-      "id": 559543,
-      "competition": "FL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "FC Lorient",
-      "awayTeam": "Le Havre AC",
-      "venue": null
-    },
-    {
-      "id": 559544,
-      "competition": "FL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "AJ Auxerre",
-      "awayTeam": "RC Strasbourg Alsace",
-      "venue": null
-    },
-    {
-      "id": 559545,
-      "competition": "FL1",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "stage": "REGULAR_SEASON",
-      "homeTeam": "Toulouse FC",
-      "awayTeam": "AS Monaco FC",
       "venue": null
     },
     {
@@ -4069,6 +4025,39 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "1. FC Köln",
       "awayTeam": "Hamburger SV",
+      "venue": null
+    },
+    {
+      "id": 559541,
+      "competition": "FL1",
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Paris FC",
+      "awayTeam": "ES Troyes AC",
+      "venue": null
+    },
+    {
+      "id": 559543,
+      "competition": "FL1",
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "FC Lorient",
+      "awayTeam": "Le Havre AC",
+      "venue": null
+    },
+    {
+      "id": 559544,
+      "competition": "FL1",
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "AJ Auxerre",
+      "awayTeam": "RC Strasbourg Alsace",
       "venue": null
     },
     {
@@ -4289,6 +4278,17 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "FC Internazionale Milano",
       "awayTeam": "AC Milan",
+      "venue": null
+    },
+    {
+      "id": 559545,
+      "competition": "FL1",
+      "utcDate": "2027-02-14T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Toulouse FC",
+      "awayTeam": "AS Monaco FC",
       "venue": null
     },
     {
@@ -5466,6 +5466,116 @@
       "stage": "REGULAR_SEASON",
       "homeTeam": "Hamburger SV",
       "awayTeam": "SC Paderborn 07",
+      "venue": null
+    },
+    {
+      "id": 560812,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Nottingham Forest FC",
+      "awayTeam": "Newcastle United FC",
+      "venue": null
+    },
+    {
+      "id": 560813,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "AFC Bournemouth",
+      "awayTeam": "Tottenham Hotspur FC",
+      "venue": null
+    },
+    {
+      "id": 560814,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Manchester City FC",
+      "awayTeam": "Everton FC",
+      "venue": null
+    },
+    {
+      "id": 560815,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Arsenal FC",
+      "awayTeam": "Crystal Palace FC",
+      "venue": null
+    },
+    {
+      "id": 560816,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Leeds United FC",
+      "awayTeam": "Hull City AFC",
+      "venue": null
+    },
+    {
+      "id": 560817,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Sunderland AFC",
+      "awayTeam": "Manchester United FC",
+      "venue": null
+    },
+    {
+      "id": 560818,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Liverpool FC",
+      "awayTeam": "Aston Villa FC",
+      "venue": null
+    },
+    {
+      "id": 560819,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Brighton & Hove Albion FC",
+      "awayTeam": "Fulham FC",
+      "venue": null
+    },
+    {
+      "id": 560820,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Brentford FC",
+      "awayTeam": "Ipswich Town FC",
+      "venue": null
+    },
+    {
+      "id": 560821,
+      "competition": "PL",
+      "utcDate": "2027-03-03T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 28,
+      "stage": "REGULAR_SEASON",
+      "homeTeam": "Chelsea FC",
+      "awayTeam": "Coventry City FC",
       "venue": null
     }
   ]
